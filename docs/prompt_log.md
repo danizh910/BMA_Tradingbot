@@ -81,3 +81,15 @@ Zusätzlich: Fehler in der eigenen Review-Checkliste aus Schritt 1 (Sortino-Nenn
 - Git-Name ist `danizh910`, kein Klarname → Spalte «wer» bei den Repo-Einträgen offen.
 - `../naiv test/backtest.py` (Naiv-Test, Metaprompt C?) liegt ausserhalb des Repos und ist nirgends dokumentiert.
 - Alle `[bitte ergänzen]` in Journal, Prompt-Sammlung, Quellen und Deklaration.
+
+---
+
+## 2026-12-07 – Standortbestimmung Produkt nach AAR 3
+
+**Prompt (Zusammenfassung):** Doku-Entwurf «Maschine gegen Markt» (Kap. 1) und AAR 3 hochgeladen. Frage: Was muss am Prototyp noch gemacht werden, wie weit sind Bot und Strategien, braucht automatisches Trading eine API? Alles gemäss Vorgaben.
+
+**Iterationen:** 0 (nur Analyse, kein Code geändert)
+
+**Geänderte Dateien:** `docs/status.md` (Phasenstand, Stand pro Frage, Fahrplan bis 07.02.), `docs/prompt_log.md`, `docs/prompt_sammlung.csv`
+
+**Offene Punkte:** E20, E25, Grid-Ränder; Naiv-Version ins Repo; Auswertung TF2/TF3 + Ergebnisseite vor dem Einfrieren; Team-Review; Journal seit 20.10. nachtragen; Begriff «trainieren» in AAR/Doku durch «optimieren» ersetzen (keine Machine-Learning-Komponente).
