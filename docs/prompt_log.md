@@ -93,3 +93,15 @@ Zusätzlich: Fehler in der eigenen Review-Checkliste aus Schritt 1 (Sortino-Nenn
 **Geänderte Dateien:** `docs/status.md` (Phasenstand, Stand pro Frage, Fahrplan bis 07.02.), `docs/prompt_log.md`, `docs/prompt_sammlung.csv`
 
 **Offene Punkte:** E20, E25, Grid-Ränder; Naiv-Version ins Repo; Auswertung TF2/TF3 + Ergebnisseite vor dem Einfrieren; Team-Review; Journal seit 20.10. nachtragen; Begriff «trainieren» in AAR/Doku durch «optimieren» ersetzen (keine Machine-Learning-Komponente).
+
+---
+
+## 2026-12-07 – Erklärung offene Entscheide (E20, E25, Grid-Ränder)
+
+**Prompt (Zusammenfassung):** «was sind die auswirkungen pro entscheidung bitte hilf mir dabei (auch beim verständnis)»
+
+**Iterationen:** 0. Auswirkung von E20 nur in einer Rechnung ausserhalb des Codes nachgerechnet (In-Sample): Alle Strategien sind am 31.12.2022 in Cash, betroffen ist nur Buy & Hold (Sharpe 0.4386 → 0.4383, Rendite −0.12 Prozentpunkte). Grid nicht erweitert, auch nicht testweise (jeder angeschaute Versuch würde als zusätzlicher Versuch zählen).
+
+**Geänderte Dateien:** `docs/prompt_log.md`, `docs/prompt_sammlung.csv`
+
+**Offene Punkte:** Entscheide des Teams zu E20, E25 und den Grid-Rändern in `docs/entscheidungen.md` eintragen.
